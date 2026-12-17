@@ -14,9 +14,9 @@ const date_os2 = [1990, 1992, 1994, 1996];
 const imgs_deb = ["debian3", "debian5", "debian7", "debian12"];
 const vers_deb = ["3.0", "5.0", "7", "12"];
 const date_deb = [2002, 2009, 2013, 2023];
-const imgs_ami = ["amigaos13", "amigaos21", "amigaos31", "amigaos35", "amigaos41", "amigaos32"]
-const vers_ami = ["1.3", "2.04", "3.1", "3.5", "4.1", "3.2.3"]
-const date_ami = [1988, 1991, 1994, 1999, 2008, 2021]
+const imgs_ami = ["amigaos13", "amigaos21", "amigaos31", "amigaos39", "amigaos41", "amigaos32"]
+const vers_ami = ["1.3", "2.04", "3.1", "3.9", "4.1", "3.2.3"]
+const date_ami = [1988, 1991, 1994, 2000, 2008, 2021]
 
 var row = 1
 
@@ -74,7 +74,7 @@ if (os_array[os_id] == "Windows") {
     img_id = Math.floor(Math.random() * imgs_ami.length);
     main_img = imgs_ami[img_id];
     company = "Commodore"
-	if (main_img == "amigaos35") {
+	if (main_img == "amigaos39") {
 		company = "Haage & Partner"
 	} else if (main_img == "amigaos41" || main_img == "amigaos32") {
 		company = "Hyperion"
@@ -205,7 +205,7 @@ function check_select_ver(button) {
 		version_array = vers_deb
 		date_array = date_deb
 	} else if (OS == "AmigaOS") {
-		if (version == "3.5") {
+		if (version == "3.9") {
 			document.getElementById("company").innerHTML = "Haage & Partner";
 		} else if (version == "4.1" || version == "3.2") {
 			document.getElementById("company").innerHTML = "Hyperion";
