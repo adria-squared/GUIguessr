@@ -75,7 +75,7 @@ if (os_array[os_id] == "Windows") {
     main_img = imgs_ami[img_id];
     company = "Commodore"
 	if (main_img == "amigaos39") {
-		company = "Haage & Partner"
+		company = "Haage &amp; Partner"
 	} else if (main_img == "amigaos41" || main_img == "amigaos32") {
 		company = "Hyperion"
 	}
@@ -206,7 +206,7 @@ function check_select_ver(button) {
 		date_array = date_deb
 	} else if (OS == "AmigaOS") {
 		if (version == "3.9") {
-			document.getElementById("company").innerHTML = "Haage & Partner";
+			document.getElementById("company").innerHTML = "Haage &amp; Partner";
 		} else if (version == "4.1" || version == "3.2") {
 			document.getElementById("company").innerHTML = "Hyperion";
 		} else {
